@@ -10,7 +10,7 @@ It really stuck with me because ordinarily, if I were to list the things I was t
 
 So for Thanksgiving, I'm writing my list here. 
 
---
+---
 
 Thank you for napkins. Thank you for forks. Thank you for plates, the way they scatter when they break, and the awful feeling of glass in the air before it hits the ground when you know that you can't catch it. In that moment, I believe I'm actually flying. Thank you for flowers and the way the sunlight shines through them. Thank you for the moon. Thank you for the sky, the trees and their incessant shaking at the tops and the warmth I feel from one who is giant and old and certainly more than just a tree. 
 
@@ -26,6 +26,6 @@ Thank you for writing. Thank you for words. Thank you for the clickity crunch of
 
 Thank you.
 
---
+---
 
 Happy Thanksgiving everyone, I am grateful for all of you. 
